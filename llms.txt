@@ -1,0 +1,21 @@
+# ナチュラルアートクリニック 腸内フローラ検査（Natural Art Clinic）
+
+> 腸内フローラ検査の案内サイト。腸年齢・腸内フローラバランス・GI-MAPなどの検査を、ナチュラルアートクリニックが案内しています。
+
+## 基本情報
+- 名称: ナチュラルアートクリニック（Natural Art Clinic）
+- 院長: 御川安仁
+- 住所: 〒102-0085 東京都千代田区六番町6-5 アンドロイドビル2階
+- 電話: 03-6256-8448
+
+## 主な検査
+- 腸年齢
+- 腸内フローラバランス
+- GI-MAP
+
+## ページ
+- 日本語: https://flora-kensa.com/
+- English: https://flora-kensa.com/natural-en.html
+- 簡體中文: https://flora-kensa.com/natural-zh.html
+- 한국어: https://flora-kensa.com/natural-ko.html
+- 繁體中文（台灣）: https://flora-kensa.com/natural-tw.html
